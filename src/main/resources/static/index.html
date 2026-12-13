@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shortlist | Placement tracker</title>
+<link rel="stylesheet" href="/style.css">
+<script src="/app.js" defer></script>
+</head>
+<body>
+<main id="gate">
+<section class="hero">
+<div class="brand"><b>↗</b> Shortlist</div>
+<div class="copy"><small>PLACEMENT TRACKER</small><h1>From first click<br>to <em>offer letter.</em></h1>
+<p>Keep your applications, interviews and offers in one place.</p></div>
+<svg viewBox="0 0 600 300" aria-hidden="true">
+<defs><pattern id="dots" width="13" height="13" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.6" fill="#83af99"/></pattern></defs>
+<circle cx="420" cy="160" r="133" fill="#ffb286"/>
+<path fill="url(#dots)" d="M0 105h250v200H0z"/>
+<path fill="#6cb597" d="M0 300v-45h119v-52h113v-52h113V99h113V47h142v253z"/>
+<path fill="#c7f485" d="M0 300v-22h159v-52h113v-52h113v-52h113V70h102v230z"/>
+<path fill="#fffdf2" d="M190 44q5 42 45 45-40 4-45 45-5-41-45-45 40-3 45-45M245 22q2 20 21 22-19 2-21 22-3-20-21-22 18-2 21-22"/>
+</svg>
+</section>
+<section class="login">
+<form id="credentials">
+<h2 id="heading">Welcome back</h2><p id="intro">Sign in to your placement tracker.</p>
+<label>Email address<input name="email" type="email" maxlength="254" placeholder="you@college.edu" autocomplete="email" required></label>
+<label>Password<input id="password" name="password" type="password" minlength="10" maxlength="72" placeholder="At least 10 characters" autocomplete="current-password" required></label>
+<button id="submitAuth">Sign in &nbsp; →</button>
+<p class="center"><span id="question">New to Shortlist?</span> <button type="button" class="link" id="switchMode">Create account</button></p>
+</form>
+</section>
+</main>
+<main id="board" hidden>
+<header><div class="brand"><b>↗</b> Shortlist</div><span id="email"></span><button class="quiet" id="logout">Sign out</button></header>
+<section class="wrap">
+<div class="row"><h2>My applications</h2><button id="add">＋ Add application</button></div>
+<div id="stats"></div>
+<div class="row filters"><input id="search" type="search" placeholder="Search company or role" aria-label="Search"><select id="filter" aria-label="Filter by stage"><option value="">All stages</option></select></div>
+<section id="list"></section>
+</section>
+</main>
+<dialog id="modal">
+<form id="job">
+<h2 id="title">Add application</h2>
+<label>Company<input name="company" maxlength="90" required></label>
+<label>Role<input name="role" maxlength="90" required></label>
+<label>Stage<select name="stage" id="stage"></select></label>
+<label>Application date<input name="applied" type="date" required></label>
+<div class="row"><button type="button" class="quiet" id="cancel">Cancel</button><button>Save application</button></div>
+<p id="formError" role="alert"></p>
+</form>
+</dialog>
+<div id="notice" role="alert" hidden></div>
+</body></html>
